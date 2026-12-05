@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+
+DAILY_WORD_LENGTH=5
+DAILY_WORD_LIMIT=6
+
+UNLIMITED_WORD_LENGTH=5
+UNLIMITED_GUESS_LIMIT=6
+
+QUICK_WORD_LENGTH=4
+QUICK_GUESS_LIMIT=4
+
+printf 'Daily: %s letters, %s guesses\n' "$DAILY_WORD_LENGTH" "$DAILY_GUESS_LIMIT"
+printf 'Unlimited: %s letters, %s guesses\n' "$UNLIMITED_WORD_LENGTH" "$UNLIMITED_GUESS_LIMIT"
+printf 'Quick Play: %s letters, %s guesses\n' "$QUICK_WORD_LENGTH" "$QUICK_GUESS_LIMIT"
